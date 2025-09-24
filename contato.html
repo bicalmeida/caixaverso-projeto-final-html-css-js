@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cerâmicas da BiA</title>
+</head>
+<body>
+    <header>
+<h1>Cerâmicas da BiA</h1>
+<h2>Lojinha virtual</h2>
+    </header>
+
+<div class="container">
+    <aside>
+        <nav>
+
+      <div class="produtos"><h2><a href="/index.html">Home</a></h2></div>
+
+      <div class="produtos"><h2>Produtos</h2>
+</div>
+<div class="lista">
+    <ul>
+    <li><a href="/amanita.html">Incensário "Amanita"</a></li>
+    <li><a href="/guara.html">Vaso "Guará"</a></li>
+    <li><a href="/polvo.html">Incensário "Polvo"</a></li>
+    <li><a href="/vaca.html">Mantegueira "Vaca"</a></li>
+</ul>
+</div>  
+      <div class="produtos"><h2><a href="/contato.html">Contato</a></h2></div>
+</nav>
+    </aside>
+
+    <main class="mainPaginas">
+      <div>
+        <h2>Entre em contato</h2>
+      </div>
+      <div class="conteudoPaginas">
+
+        <form id="formularioContato">
+    <div class="campo">
+            <label for="nomeContato">Nome:</label>
+            <input id="nomeContato" type="text" placeholder="Seu nome completo" required>
+          </div>
+
+          <div class="campo-dados">
+            <label for="emailContato">E-mail:</label>
+            <input id="emailContato" type="email" placeholder="Seu e-mail" required>
+          </div>
+          <br>
+
+          <h4>Preencha quais produtos você tem interesse em saber mais:</h4>
+
+ 
+    <input type="text" id="produtoInput" placeholder="Digite o produto" />
+    <button id="adicionarBtn" type="button">Adicionar</button>
+    <br />
+    <input type="text" id="removerProdutoInput" placeholder="Digite o produto para remover"/>
+    <button id="removerBtn" type="button">Remover</button>
+<br><br>
+    <h4>Produtos escolhidos:</h4>
+    <ul id="listaProdutos"></ul>
+    
+<br>
+
+          <div class="campo-mensagem">
+            <label for="mensagem"><h4>Quer nos dizer algo? <br>Fique a vontade para usar o campo abaixo:</h4></label><br>
+            <textarea id="mensagem" rows="7" cols="40" placeholder="Escreva sua mensagem aqui."></textarea>
+          </div>
+
+          <button type="submit" id="botao-enviar" class="botao-enviar">Enviar</button>
+        </form><br>
+
+        <div id="mensagemSucesso" class="mensagem-sucesso">
+                 </div>
+      </div>
+      <div class="voltar">
+        <p><a href="/index.html">Voltar</a></p>
+      </div>
+      </div>
+
+    </div>
+    </main>
+
+
+    <footer>
+<div class="inscricao">
+    <div class="inscrevaSe">Inscreva-se para receber as novidades!</div> 
+<div class="formulario">
+    <form>
+        <label for="inputNome">Nome</label>
+        <input id="inputNome" type="text" placeholder="Seu nome aqui"><br>
+        <label for="inputEmail">E-mail</label>
+        <input id="inputEmail" type="email" placeholder="Seu e-mail aqui"><br>
+        <button type="submit" class="cadastrar">Cadastrar</button>
+    </form>
+</div>
+</div>
+
+
+<div class="copyright">
+Criado por Bianca Almeida
+</div>
+    </footer>
+        <script src="./script.js"></script>
+</body>
+</html>
